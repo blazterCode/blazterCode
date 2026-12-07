@@ -1,6 +1,6 @@
 <div align="center">
 
-# BLAZTER.CODE
+![Blazter Code](assets/blazter-banner.svg)
 
 **IDEAS · CÓDIGO · RESULTADOS**
 
@@ -11,7 +11,7 @@
 
 Desarrollador Full Stack · Colombia
 
-[Portafolio](https://blaztercode.onrender.com) · [LinkedIn](https://linkedin.com/in/alejandrohinestroza) · [Instagram](https://instagram.com/blazter.code) · [YouTube](https://youtube.com/@blaztercode986) · [TikTok](https://tiktok.com/@blazter.code)
+[Portafolio](https://blaztercode.onrender.com) · [LinkedIn](https://linkedin.com/in/alejandrohinestroza) · [Instagram](https://instagram.com/blazter.code) · [YouTube](https://youtube.com/@blaztercode986) · [TikTok](https://tiktok.com/@blazter.code) · [Facebook](https://www.facebook.com/1476622855538409)
 
 </div>
 
